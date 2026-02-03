@@ -1,0 +1,119 @@
+:root {
+  /* CoC Inspired Palette */
+  --coc-grass-light: #8dc73f;
+  --coc-grass-dark: #70a22e;
+  --coc-gold: #fbce2d;
+  --coc-gold-shadow: #d4a017;
+  --coc-orange: #ff9f00; /* Buttons */
+  --coc-orange-dark: #cc7a00;
+  --coc-text-dark: #2f2f2f;
+  --coc-text-light: #ffffff;
+  --coc-panel-bg: rgba(255, 255, 255, 0.95);
+  --coc-border: #5c4128;
+  --glass-bg: rgba(20, 20, 20, 0.6);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Rubik', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Grass Pattern Background */
+  background-color: var(--coc-grass-light);
+  background-image: 
+    linear-gradient(45deg, var(--coc-grass-dark) 25%, transparent 25%, transparent 75%, var(--coc-grass-dark) 75%, var(--coc-grass-dark)),
+    linear-gradient(45deg, var(--coc-grass-dark) 25%, transparent 25%, transparent 75%, var(--coc-grass-dark) 75%, var(--coc-grass-dark));
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
+  color: var(--coc-text-dark);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Lilita One', 'Rubik', sans-serif; /* Rounded, fun font feel */
+  font-weight: 400; /* Lilita One is already bold */
+  text-shadow: 2px 2px 0px rgba(0,0,0,0.2);
+  color: #fff;
+  -webkit-text-stroke: 1px var(--coc-border);
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  box-shadow: 0 4px 0 rgba(0,0,0,0.3);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 rgba(0,0,0,0.3);
+}
+
+a {
+  color: var(--coc-gold);
+  text-decoration: none;
+}
+/* Alliance Page */
+.alliance-page {
+    padding: 20px;
+    color: white;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.alliance-create-form,
+.alliance-dashboard {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #666;
+}
+
+.alliance-create-form label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.alliance-create-form input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.btn-create,
+.btn-join,
+.btn-leave {
+    background: var(--coc-green);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.btn-leave {
+    background: #e74c3c;
+}
+
+.members-list {
+    list-style: none;
+    padding: 0;
+}
+
+.member-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}

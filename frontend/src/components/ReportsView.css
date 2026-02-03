@@ -1,0 +1,152 @@
+.reports-view {
+  padding: 20px;
+  color: #e0d0b0;
+}
+
+.reports-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.report-item {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #5a4a3a;
+}
+
+.report-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.outcome.win {
+  color: #5cb85c;
+  font-weight: bold;
+}
+
+.outcome.loss {
+  color: #d9534f;
+  font-weight: bold;
+}
+
+.report-card {
+  background: #2b2b2b;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  border: 2px solid #5a4a3a;
+}
+
+.report-card.win {
+  border-color: #f1c40f;
+  box-shadow: 0 0 20px rgba(241, 196, 15, 0.3);
+}
+
+.report-card.loss {
+  border-color: #c0392b;
+  box-shadow: 0 0 20px rgba(192, 57, 43, 0.3);
+}
+
+.report-card h2 {
+  display: none;
+  /* Hide old h2 if present, we use .result-banner now */
+}
+
+.result-banner {
+  text-align: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.result-banner h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  text-shadow: 0 4px 0 rgba(0, 0, 0, 0.5);
+}
+
+.report-card.win .result-banner h1 {
+  color: #f1c40f;
+}
+
+.report-card.loss .result-banner h1 {
+  color: #e74c3c;
+}
+
+.timestamp {
+  text-align: center;
+  color: #999;
+  font-size: 0.8rem;
+  margin-bottom: 20px;
+}
+
+.battle-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  border-top: 1px solid #444;
+  border-bottom: 1px solid #444;
+  padding: 20px 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.side {
+  flex: 1;
+  text-align: center;
+}
+
+.vs {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #888;
+  margin: 0 10px;
+}
+
+.result-narrative {
+  text-align: center;
+  font-size: 1.1rem;
+  font-style: italic;
+  margin: 20px 0;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  border-left: 4px solid #888;
+}
+
+.report-card.win .result-narrative {
+  border-left-color: #f1c40f;
+  color: #f1c40f;
+}
+
+.report-card.loss .result-narrative {
+  border-left-color: #c0392b;
+  color: #e74c3c;
+}
+
+.lost {
+  color: #d9534f;
+}
+
+.res-badge {
+  background: #444;
+  padding: 5px 10px;
+  border-radius: 12px;
+  margin: 0 5px;
+  font-size: 0.9em;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}

@@ -1,0 +1,107 @@
+/* Simple Visible Login */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: #111;
+  /* Clean dark background */
+}
+
+.login-card {
+  background: linear-gradient(135deg, #2c3e50, #1a252f);
+  border: 2px solid #f1c40f;
+  /* High contrast gold border */
+  border-radius: 12px;
+  padding: 3rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+  text-align: center;
+}
+
+.login-title {
+  margin: 0 0 0.5rem;
+  font-size: 2.2rem;
+  color: #f1c40f;
+  /* Gold */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.login-subtitle {
+  margin: 0 0 2rem;
+  font-size: 1rem;
+  color: #bdc3c7;
+  /* Clear light grey */
+  font-weight: 300;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.login-form input {
+  padding: 1rem;
+  border: 2px solid #555;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  font-size: 1.1rem;
+  transition: border-color 0.2s;
+}
+
+.login-form input:focus {
+  border-color: #f1c40f;
+  background: rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+.login-form button[type="submit"] {
+  border: none;
+  cursor: pointer;
+  padding: 1rem;
+  border-radius: 6px;
+  background: #f1c40f;
+  /* Solid Gold */
+  color: #000;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: transform 0.1s, background 0.2s;
+}
+
+.login-form button[type="submit"]:hover {
+  background: #f39c12;
+  transform: translateY(-2px);
+}
+
+.login-error {
+  color: #e74c3c;
+  background: rgba(231, 76, 60, 0.1);
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #e74c3c;
+  font-weight: bold;
+}
+
+.login-toggle {
+  display: inline-block;
+  margin-top: 1.5rem;
+  background: none;
+  border: none;
+  color: #3498db;
+  /* Clear blue for link */
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.login-toggle:hover {
+  color: #5dade2;
+}
